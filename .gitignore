@@ -2,41 +2,28 @@
 *.lib
 *.so
 *.exe
+*.tar.gz
 
-# Environment specific files
 .vscode/
-__pycache__/
 *__pycache__/
-.venv/
+.venv*/
+.torch/
+*.egg-info/
+.pkl_memoize_py3/
 *.pyc
 
-# Build folders
 *build/
 
-# Vivado Simulation files
+hls_utils/*.tcl
+*vitis_hls.log
+*hls.app
 *project.sim/
 
-# Approximate Computing project files (on hold)
-approx/
-llvm/profiler/
-llvm/utils/
-llvm/clang_plugins/
-
-# Ignore everything with this prefix
-___*
-
-data/anchor_solutions/
-
-/baselines/
-/tests/
-/results_temp/
-
-dataset/
 models/
-
-/scripts/shap/
-/scripts/analysis/
-
-hls_utils/*.tcl
-vitis_hls.log
-hls.app
+dataset/
+source_dataset/
+/data/anchor_solutions/
+/data_gen/
+/baselines/
+/ablations/
+/experiments/

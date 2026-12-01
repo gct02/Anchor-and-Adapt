@@ -1,0 +1,25 @@
+[project]
+name = "anchor-and-adapt"
+version = "0.1.0"
+description = "Surrogate models for multi-objective high-level synthesis DSE"
+requires-python = ">=3.10,<3.13"
+ 
+dependencies = [
+    # *** Install the CUDA build of torch first ***
+    "torch==2.4.1",
+    "torch_geometric>=2.6.1,<2.7",
+    "numpy>=1.22.4,<2.4",
+    "scipy>=1.13.0",
+    "pandas>=2.2.2",
+    "scikit-learn>=1.4.2",
+    "matplotlib>=3.8.4",
+    "seaborn>=0.13.2",
+    "tqdm"
+]
+ 
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+ 
+[tool.setuptools.packages.find]
+include = ["ancad*"]

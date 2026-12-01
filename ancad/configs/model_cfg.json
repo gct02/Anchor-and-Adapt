@@ -1,0 +1,47 @@
+{
+    "achieved_clk": {
+        "hidden_dim": 64,
+        "n_layers_micro": 2,
+        "n_layers_macro": 3,
+        "heads": 2,
+        "dropout": 0.1,
+        "jk_mode": "max",
+        "hybrid_pool": true
+    },
+    "area": {
+        "hidden_dim": 96,
+        "n_layers_micro": 2,
+        "n_layers_macro": 3,
+        "heads": 4,
+        "dropout": 0.1,
+        "jk_mode": "cat",
+        "hybrid_pool": false
+    },
+    "cc": {
+        "hidden_dim": 96,
+        "n_layers_micro": 2,
+        "n_layers_macro": 3,
+        "heads": 4,
+        "dropout": 0.1,
+        "jk_mode": "max",
+        "hybrid_pool": true
+    },
+    "dynamic_power": {
+        "hidden_dim": 96,
+        "n_layers_micro": 2,
+        "n_layers_macro": 3,
+        "heads": 4,
+        "dropout": 0.1,
+        "jk_mode": "max",
+        "hybrid_pool": true
+    },
+    "mtl": {
+        "hidden_dim": 96,
+        "n_layers_micro": 2,
+        "n_layers_macro": 3,
+        "heads": 4,
+        "dropout": 0.1,
+        "jk_mode": "cat",
+        "hybrid_pool": true
+    }
+}
